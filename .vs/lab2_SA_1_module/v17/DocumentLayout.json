@@ -1,0 +1,672 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\menu\\disciplinemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\menu\\disciplinemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\interfaces\\iactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\enums\\activitytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\activitytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\discipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\discipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\universitymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\universitymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\enums\\equipmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\equipmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\interfaces\\iequipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iequipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\englishdiscipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\englishdiscipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\oopdiscipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\oopdiscipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\menu\\equipmentmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\menu\\equipmentmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\menu\\groupmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\menu\\groupmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\menu\\menuhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\menu\\menuhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\consoleapp\\menu\\teachermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB5C6B7-6F42-4BDD-AC9D-D48E61E0E941}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\menu\\teachermenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|c:\\users\\\u0438\u043C\u044F\\downloads\\appz-lab-1\\appz-lab-1\\domain\\entities\\architecturediscipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4D60DE-57BC-4F9F-8514-3FF9CCF5BEE1}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\architecturediscipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\DeviceMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\SettingsMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Interfaces\\IDevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\DeviceBase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\ActionsMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\PowerMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Status\\StatusView.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Application\\DeviceService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\IPeripheral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Battery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Memory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Processor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\TouchScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Tablet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\UsageMode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\DeviceAction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 571,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\MainMenu.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\MainMenu.cs",
+              "RelativeToolTip": "ConsoleApp\\MainMenu.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwEQAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:48:25.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentGroup.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\StudentGroup.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\StudentGroup.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\StudentGroup.cs",
+              "RelativeToolTip": "Domain\\Entities\\StudentGroup.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:51:26.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IActivity.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Interfaces\\IActivity.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IActivity.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Interfaces\\IActivity.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IActivity.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:49:55.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEquipment.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Interfaces\\IEquipment.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IEquipment.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Interfaces\\IEquipment.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IEquipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:49:56.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UniversityManager.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\UniversityManager.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\UniversityManager.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\UniversityManager.cs",
+              "RelativeToolTip": "Domain\\Entities\\UniversityManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:51:36.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\Teacher.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Teacher.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\Teacher.cs",
+              "RelativeToolTip": "Domain\\Entities\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:51:32.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Discipline.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\Discipline.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Discipline.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\Discipline.cs",
+              "RelativeToolTip": "Domain\\Entities\\Discipline.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:51:10.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ActivityType.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Enums\\ActivityType.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\ActivityType.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Enums\\ActivityType.cs",
+              "RelativeToolTip": "Domain\\Enums\\ActivityType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:49:53.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DisciplineMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\DisciplineMenu.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Menu\\DisciplineMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\DisciplineMenu.cs",
+              "RelativeToolTip": "ConsoleApp\\Menu\\DisciplineMenu.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwFgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:50:39.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EquipmentType.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Enums\\EquipmentType.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\EquipmentType.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Enums\\EquipmentType.cs",
+              "RelativeToolTip": "Domain\\Enums\\EquipmentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:49:51.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnglishDiscipline.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\EnglishDiscipline.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\EnglishDiscipline.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\EnglishDiscipline.cs",
+              "RelativeToolTip": "Domain\\Entities\\EnglishDiscipline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:51:17.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppState.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\AppState.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\AppState.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\AppState.cs",
+              "RelativeToolTip": "ConsoleApp\\AppState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:50:20.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T12:01:02.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-11T12:01:05.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\Equipment.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Equipment.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\Equipment.cs",
+              "RelativeToolTip": "Domain\\Entities\\Equipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:51:21.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OopDiscipline.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\OopDiscipline.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\OopDiscipline.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\OopDiscipline.cs",
+              "RelativeToolTip": "Domain\\Entities\\OopDiscipline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:51:23.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TeacherMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\TeacherMenu.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Menu\\TeacherMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\TeacherMenu.cs",
+              "RelativeToolTip": "ConsoleApp\\Menu\\TeacherMenu.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:50:22.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MenuHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\MenuHelper.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Menu\\MenuHelper.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\MenuHelper.cs",
+              "RelativeToolTip": "ConsoleApp\\Menu\\MenuHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:50:26.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GroupMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\GroupMenu.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Menu\\GroupMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\GroupMenu.cs",
+              "RelativeToolTip": "ConsoleApp\\Menu\\GroupMenu.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:50:33.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EquipmentMenu.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\EquipmentMenu.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Menu\\EquipmentMenu.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\ConsoleApp\\Menu\\EquipmentMenu.cs",
+              "RelativeToolTip": "ConsoleApp\\Menu\\EquipmentMenu.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T04:50:36.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ArchitectureDiscipline.cs",
+              "DocumentMoniker": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\ArchitectureDiscipline.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\ArchitectureDiscipline.cs",
+              "ToolTip": "C:\\Users\\\u0418\u043C\u044F\\Downloads\\APPZ-LAB-1\\APPZ-LAB-1\\Domain\\Entities\\ArchitectureDiscipline.cs",
+              "RelativeToolTip": "Domain\\Entities\\ArchitectureDiscipline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T16:49:37.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeviceMenu.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\DeviceMenu.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\DeviceMenu.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\DeviceMenu.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\DeviceMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:53:50.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SettingsMenu.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\SettingsMenu.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\SettingsMenu.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\SettingsMenu.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\SettingsMenu.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwCMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:54:02.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Menu.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Menu.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Menu.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Menu.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:53:21.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IDevice.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Interfaces\\IDevice.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Interfaces\\IDevice.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Interfaces\\IDevice.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Interfaces\\IDevice.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:22:47.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeviceBase.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\DeviceBase.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\DeviceBase.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\DeviceBase.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\DeviceBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:23:06.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ActionsMenu.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\ActionsMenu.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\ActionsMenu.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\ActionsMenu.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\ActionsMenu.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:54:13.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PowerMenu.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\PowerMenu.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\PowerMenu.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\PowerMenu.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\SecMenu\\PowerMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:54:27.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StatusView.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Status\\StatusView.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Status\\StatusView.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Status\\StatusView.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\ConsoleApp\\Status\\StatusView.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAwCYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:53:35.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DeviceService.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Application\\DeviceService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Application\\DeviceService.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Application\\DeviceService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Application\\DeviceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:25:15.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IPeripheral.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\IPeripheral.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\IPeripheral.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\IPeripheral.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\IPeripheral.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T09:17:01.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Battery.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Battery.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Battery.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Battery.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Battery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:21:56.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Memory.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Memory.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Memory.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Memory.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Memory.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:22:20.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Processor.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Processor.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Processor.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Processor.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\Processor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:22:07.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TouchScreen.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\TouchScreen.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\TouchScreen.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\TouchScreen.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Components\\TouchScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:22:30.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Tablet.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Tablet.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Tablet.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Tablet.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Tablet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:23:42.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Smartphone.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Smartphone.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Smartphone.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Smartphone.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Smartphone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:23:31.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Laptop.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Laptop.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Laptop.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Devices\\Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:23:20.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UsageMode.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\UsageMode.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\UsageMode.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\UsageMode.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\UsageMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:21:45.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DeviceAction.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\DeviceAction.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\DeviceAction.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\DeviceAction.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\artem\\source\\repos\\lab2_SA_1_module\\Domain\\Enums\\DeviceAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:21:32.552Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
